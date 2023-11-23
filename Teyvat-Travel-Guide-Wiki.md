@@ -44,7 +44,7 @@ This compendium contains both the actual functional automation effects for every
 ### Elements
 This compendium contains all 7 of the unique Elemental Status effects from the module, and is crucial to how all the automation functions. These effects will see a lot of use, as per the Teyvat Travel Guide rules, effects with the traits of these elements will apply each of these respective status conditions. As a result, I highly recommend using the [Quick Insert - Search Widget](https://foundryvtt.com/packages/quick-insert) module to enable easy access to each Element by being able to search for the name of each respective element and quickly drag and drop it onto a creature, rather than having to navigate through the folder structure every time. Also included in this compendium is a subfolder containing permanent versions of the 7 Elemental Status effects. These are otherwise identical to the 7 in the main folder, except their duration is unlimited rather than 2 rounds and they are labeled as permanent as a reminder to not consume/remove them when triggering Elemental Reactions.
 
-### Items
+### Equipment
 This compendium contains actual equipment items found in the module. Art and descriptions and rules text are included for each item. A Mora subfolder is also included that has varying denominations of the currency Mora, if you want to use them as opposed to the standard copper/silver/gold/platinum pieces.
 
 
