@@ -26,29 +26,27 @@ All of the creatures in the Teyvat Travel Guide can be found in the actors tab, 
 
 Notably, a folder for Elemental Reactions is included. It only includes the Elemental Shard and Dendro Core of the Crystallize and Bloom Reactions, respectively. Though these are not creatures, I did find that making these into actors makes it much easier to automate their effects. The Dendro Core, for example, has "Strikes" that can quickly roll the damage for the relevant Elemental Reactions the Dendro Core can be involved in, and a series of roll option checkboxes to scale the damage appropriately to a creature's Elemental Mastery. This also allows the Dendro Core to be separately targeted by attacks and effects, which can trigger the automation for its secondary Elemental Reactions.
 
-## Items
-The bulk of the automation for everything in this module can be found in the Items tab in Foundry. The following is how these effects are categorized and organized into folders.
-
-### Creature Ability Effects
-This folder contains automation effects for the abilities of every applicable creature in the Teyvat Travel Guide, sorted by creature family and type. Generally, you wont have to grab items from this folder, unless you accidentally delete a creatures ability, as every creature has their ability effects directly linked on their sheet.
-
-### Elemental Reaction Effects
-This folder contains a few items that automate the effects of certain Elemental Reactions that have a persistent duration, such as the persistent damage from Burning and Electro-Charged, the temporary Hit Points and resistances granted by Crystalline Shards, the scaling weakness to physical damage granted by Superconduct, the bonus damage from Catalyze, and the Off-guard and Stunned condition granted by the Frozen condition. Similarly to the above effects, you generally won't have to grab items from this folder to apply to creatures, as the relevant Elemental Reactions will automatically include a link to these items in the damage card in the chat window for easy drag and drop access onto creatures.
-
-### Elemental Reactions
-This folder contains both the actual functional automation effects for every single Elemental Reaction in the 'Automation Effects' subfolder, and Elemental Reaction items for quick reference to the rules text for every Elemental Reaction with no functional automation. You generally do not have to apply the automation effects directly, unless you are trying to trigger the automation for an Elemental Reaction that is not supported in Foundry yet (e.g. adding the Vaporize Bonus Damage (Pyro) effect to a spellcaster before they cast a Fireball spell targeting multiple creatures with the Wet status, as Elemental Reactions for non-targetable spell damage rolls does not seem to be automatable at this time).
-
-### Elements
-This folder contains all 7 of the unique Elemental Status effects from the module, and is crucial to how all the automation functions. This folder will see a lot of use, as per the Teyvat Travel Guide rules, effects with the traits of these elements will apply each of these respective status conditions. As a result, I highly recommend using the [Quick Insert - Search Widget](https://foundryvtt.com/packages/quick-insert) module to enable easy access to each Element by being able to search for the name of each respective element and quickly drag and drop it onto a creature, rather than having to navigate through the folder structure every time. Also included in this folder is a subfolder containing permanent versions of the 7 Elemental Status effects. These are otherwise identical to the 7 in the main folder, except their duration is unlimited rather than 2 rounds and they are labeled as permanent as a reminder to not consume/remove them when triggering Elemental Reactions.
-
-### Items
-This folder contains actual equipment items found in the module. Art and descriptions and rules text are included for each item. A Mora subfolder is also included that has varying denominations of the currency Mora, if you want to use them as opposed to the standard copper/silver/gold/platinum pieces.
-
 ## Journal
 The journal tab contains a single journal entry, which only contains a link to the Scribe with all the up to date rules and setting information, which can also be found [here](https://scribe.pf2.tools/v/pY57qpow-genshin-impact-pf2e).
 
 ## Compendium Packs
-The compendium packs tab contains a single adventure document that contains all the above content. It provides a brief description of the module and item count for all of the above content in each category.
+The compendium packs tab contains an adventure document that can be used to import all the above actors, scenes, and journals. It provides a brief description of the module and item count for all of the above content in each category. The bulk of the automation for everything in this module can be found in the rest of the included item compendiums. The following is how these items are categorized and organized into separate compendiums and folders.
+
+### Creature Ability Effects
+This compendium contains automation effects for the abilities of every applicable creature in the Teyvat Travel Guide, sorted by creature family and type. Generally, you wont have to grab items from this folder, unless you accidentally delete a creatures ability, as every creature has their ability effects directly linked on their sheet.
+
+### Elemental Reaction Effects
+This compendium contains a few items that automate the effects of certain Elemental Reactions that have a persistent duration, such as the persistent damage from Burning and Electro-Charged, the temporary Hit Points and resistances granted by Crystalline Shards, the scaling weakness to physical damage granted by Superconduct, the bonus damage from Catalyze, and the Off-guard and Stunned condition granted by the Frozen condition. Similarly to the above effects, you generally won't have to grab items from this folder to apply to creatures, as the relevant Elemental Reactions will automatically include a link to these items in the damage card in the chat window for easy drag and drop access onto creatures.
+
+### Elemental Reactions
+This compendium contains both the actual functional automation effects for every single Elemental Reaction in the 'Automation Effects' subfolder, and Elemental Reaction items for quick reference to the rules text for every Elemental Reaction with no functional automation. You generally do not have to apply the automation effects directly, unless you are trying to trigger the automation for an Elemental Reaction that is not supported in Foundry yet (e.g. adding the Vaporize Bonus Damage (Pyro) effect to a spellcaster before they cast a Fireball spell targeting multiple creatures with the Wet status, as Elemental Reactions for non-targetable spell damage rolls does not seem to be automatable at this time).
+
+### Elements
+This compendium contains all 7 of the unique Elemental Status effects from the module, and is crucial to how all the automation functions. These effects will see a lot of use, as per the Teyvat Travel Guide rules, effects with the traits of these elements will apply each of these respective status conditions. As a result, I highly recommend using the [Quick Insert - Search Widget](https://foundryvtt.com/packages/quick-insert) module to enable easy access to each Element by being able to search for the name of each respective element and quickly drag and drop it onto a creature, rather than having to navigate through the folder structure every time. Also included in this compendium is a subfolder containing permanent versions of the 7 Elemental Status effects. These are otherwise identical to the 7 in the main folder, except their duration is unlimited rather than 2 rounds and they are labeled as permanent as a reminder to not consume/remove them when triggering Elemental Reactions.
+
+### Items
+This compendium contains actual equipment items found in the module. Art and descriptions and rules text are included for each item. A Mora subfolder is also included that has varying denominations of the currency Mora, if you want to use them as opposed to the standard copper/silver/gold/platinum pieces.
+
 
 ## Miscellaneous
 All 7 of the elements have their own damage type, though in the case of Pyro, Cryo, and Electro, they are mostly there for symmetry with the other elements, as fire, cold, and electricity are already existing damage types in PF2e. I don't recommend actually using these custom damage types in place of the already existing damage types, as while they will work properly with the creatures included in this supplement, all other creatures will not have compatibility with them (e.g. a creature not from this module that's immune to fire won't be immune to Pyro damage, even though they are synonymous).
